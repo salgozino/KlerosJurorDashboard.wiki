@@ -9,6 +9,7 @@ The chance to be drawn as a juror in a case is calculated as:
 
 # Total Staked in Court
 > take a look into the totalStakedByCourt method of the StakesKleros function, in the Kleros.py file.
+
 The total staked in a Court is the sum of the PNK staked in the actual court and all the childs courts.
 e.g. In the Blockchain - Non Technical is the sum of the PNK staked in Blockchain-Non Technical and Blockchain-Non Technical-Token Listing. In the Onboarding court, is just the PNK staked in that court.
 
